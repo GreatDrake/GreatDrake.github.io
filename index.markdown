@@ -25,7 +25,7 @@ I have a background in competitive programming, I participated in <a href="https
 
 * **Numerical Integration on Bounded Domains via Learned Reflected Diffusions** \
 Kirill Korolev, Artur Goldman, Timofei Gritsaev, Tigran Ramazyan, <ins>Nikita Morozov</ins> \
-[arXiv](https://openreview.net/forum?id=prchfE2XE5) / [code](https://github.com/kkorolev1/reflected-diffusion-samplers) \
+[arXiv](https://arxiv.org/abs/2610.40499) / [code](https://github.com/kkorolev1/reflected-diffusion-samplers) \
 NeurIPS 2026 [Workshop on AI for Stochastic Dynamics](https://eethanshi.github.io/stochastic-dynamics-2026/) <span style="color:brown">(Oral)</span>
 
 * **Stop the Sampler! Classifier-Based Adaptive Stopping for Sampling Kernels** \
