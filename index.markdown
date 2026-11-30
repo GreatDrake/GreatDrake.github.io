@@ -23,6 +23,11 @@ I have a background in competitive programming, I participated in <a href="https
 
 ## Publications
 
+* **DAMi: RL Fine-Tuning of the MiAD Crystal Diffusion Model** \
+Andrei Nazarov&#42;, Maksim Nakhodnov&#42;, <ins>Nikita Morozov</ins>, Karina Kuchma, Nikita Kazeev, Andrey Ustyuzhanin, Mikhail Lazarev, Dmitry Vetrov, Andrey Okhotin \
+[arXiv](https://arxiv.org/abs/2611.36383) / code TBA \
+Preprint 2026
+
 * **Numerical Integration on Bounded Domains via Learned Reflected Diffusions** \
 Kirill Korolev, Artur Goldman, Timofei Gritsaev, Tigran Ramazyan, <ins>Nikita Morozov</ins> \
 [arXiv](https://arxiv.org/abs/2610.40499) / [code](https://github.com/kkorolev1/reflected-diffusion-samplers) \
@@ -35,12 +40,12 @@ NeurIPS 2026 \
 ICML 2026 [Workshop on Structured Probabilistic Inference & Generative Modeling](https://spigmworkshop2026.github.io/)
 
 * **gfnx: Fast and Scalable Library for Generative Flow Networks in JAX** \
-Daniil Tiapkin, Artem Agarkov, <ins>Nikita Morozov</ins>, Ian Maksimov, Askar Tsyganov, Timofei Gritsaev, Sergey Samsonov \
+Daniil Tiapkin&#42;, Artem Agarkov&#42;, <ins>Nikita Morozov</ins>&#42;, Ian Maksimov&#42;, Askar Tsyganov, Timofei Gritsaev, Sergey Samsonov \
 [arXiv](https://arxiv.org/abs/2511.16592) / [code](https://github.com/d-tiapkin/gfnx) / [docs](https://gfnx.readthedocs.io/en/latest/) \
 NeurIPS 2026 Evaluations & Datasets
 
 * **Proximal Policy Optimization for Amortized Discrete Sampling** \
-Anna Zykova-Myzina, Timofei Gritsaev, Daniil Tiapkin, <ins>Nikita Morozov</ins> \
+Anna Zykova-Myzina&#42;, Timofei Gritsaev&#42;, Daniil Tiapkin, <ins>Nikita Morozov</ins> \
 [arXiv](https://arxiv.org/abs/2606.15793) / [code](https://github.com/tgritsaev/ent-ppo) \
 ICML 2026 [Workshop on Structured Probabilistic Inference & Generative Modeling](https://spigmworkshop2026.github.io/)
 
