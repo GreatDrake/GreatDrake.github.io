@@ -59,7 +59,7 @@ ICML 2026 [Workshop on Structured Probabilistic Inference & Generative Modeling]
 [arXiv](https://arxiv.org/abs/2603.01786) / [code](https://github.com/GreatDrake/gfn-pathfinding) \
 ICML 2026 [Workshop on Structured Probabilistic Inference & Generative Modeling](https://spigmworkshop2026.github.io/)
 
-* **Tissue Reassembly with Generative AI** \
+* **Tissue Reconstruction with Generative AI** \
 Tingyang Yu, Chanakya Ekbote, <ins>Nikita Morozov</ins>, Antonio Herrera, Jiashuo Fan, Albert Dominguez Mantes, Salvatore Novello, Hilal Lashuel, Pascal Frossard, Stéphane d’Ascoli, Gioele La Manno, Maria Brbić \
 [bioRxiv](https://www.biorxiv.org/content/10.1101/2025.02.13.638045) / [project](https://brbiclab.epfl.ch/projects/LUNA/) / [code](https://github.com/mlbio-epfl/LUNA) \
 Nature Methods 2026 \
