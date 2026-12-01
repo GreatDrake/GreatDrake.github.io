@@ -59,6 +59,12 @@ ICML 2026 [Workshop on Structured Probabilistic Inference & Generative Modeling]
 [arXiv](https://arxiv.org/abs/2603.01786) / [code](https://github.com/GreatDrake/gfn-pathfinding) \
 ICML 2026 [Workshop on Structured Probabilistic Inference & Generative Modeling](https://spigmworkshop2026.github.io/)
 
+* **Tissue Reassembly with Generative AI** \
+Tingyang Yu, Chanakya Ekbote, <ins>Nikita Morozov</ins>, Antonio Herrera, Jiashuo Fan, Albert Dominguez Mantes, Salvatore Novello, Hilal Lashuel, Pascal Frossard, Stéphane d’Ascoli, Gioele La Manno, Maria Brbić \
+[bioRxiv](https://www.biorxiv.org/content/10.1101/2025.02.13.638045) / [project](https://brbiclab.epfl.ch/projects/LUNA/) / [code](https://github.com/mlbio-epfl/LUNA) \
+Nature Methods 2026 \
+ICML 2025 [Workshop on Generative AI and Biology](https://genbio-workshop.github.io/2025/) <span style="color:brown">(Spotlight)</span>
+
 * **Adaptive Destruction Processes for Diffusion Samplers** \
 Timofei Gritsaev, <ins>Nikita Morozov</ins>, Kirill Tamogashev, Daniil Tiapkin, Sergey Samsonov, Alexey Naumov, Dmitry Vetrov, Nikolay Malkin \
 [arXiv](https://arxiv.org/abs/2506.01541) / code TBA \
@@ -68,11 +74,6 @@ NeurIPS 2025 [Workshop on Frontiers in Probabilistic Inference](https://fpineuri
 <ins>Nikita Morozov</ins>&#42;, Ian Maksimov&#42;, Daniil Tiapkin, Sergey Samsonov \
 [arXiv](https://arxiv.org/abs/2502.07735) / [code](https://github.com/GreatDrake/non-acyclic-gfn) \
 ICML 2025
-
-* **Tissue Reassembly with Generative AI** \
-Tingyang Yu, Chanakya Ekbote, <ins>Nikita Morozov</ins>, Antonio Herrera, Jiashuo Fan, Albert Dominguez Mantes, Salvatore Novello, Hilal Lashuel, Pascal Frossard, Stéphane d’Ascoli, Gioele La Manno, Maria Brbić \
-[bioRxiv](https://www.biorxiv.org/content/10.1101/2025.02.13.638045) / [project](https://brbiclab.epfl.ch/projects/LUNA/) / [code](https://github.com/mlbio-epfl/LUNA) \
-ICML 2025 [Workshop on Generative AI and Biology](https://genbio-workshop.github.io/2025/) <span style="color:brown">(Spotlight)</span>
 
 * **Optimizing Backward Policies in GFlowNets via Trajectory Likelihood Maximization** \
 Timofei Gritsaev, <ins>Nikita Morozov</ins>, Sergey Samsonov, Daniil Tiapkin \
